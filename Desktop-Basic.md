@@ -49,4 +49,4 @@ Features of the profile include:
 
 ![](https://cdn.discordapp.com/attachments/232878373297192961/232916189251108865/unknown.png)
 
-**This was a basic overview of all the discord features outside of servers. For the guide on all your user settings and setting up your profile go to desktop settings where I will discuss how to setup your account and from there do much more on Discord!**
+**This was a basic overview of all the discord features outside of servers. For the guide on all your user settings and setting up your profile go to [Desktop Settings](https://github.com/DiscordTechSupport/discordguides/wiki/Desktop-Settings) where I will discuss how to setup your account and from there do much more on Discord!**
