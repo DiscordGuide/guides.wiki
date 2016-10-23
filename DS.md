@@ -1,4 +1,4 @@
-# User Settings! #
+# Desktop User Settings! #
 
 **Ain't nobody gonna make me use the instruction manual for nothing, bertha!**
 Well if you are here, that is obviously not you! 
