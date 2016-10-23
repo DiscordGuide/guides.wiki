@@ -31,6 +31,7 @@ This will be the pure markdown uploaded guides, I might move them over to the ac
 
 ### Extras
 * [Discord Tricks](https://github.com/DiscordTechSupport/discordguides/wiki/DT)
+* [Programming Toys](https://github.com/DiscordGuide/guides/wiki/PT)
 * [Resources](https://github.com/DiscordTechSupport/discordguides/wiki/Re)
 * [Videos](https://github.com/DiscordTechSupport/discordguides/wiki/Vid)
 
