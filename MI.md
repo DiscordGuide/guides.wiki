@@ -8,7 +8,7 @@ So, before we begin, all the screenshots are from iOS Discord v. 1.7.4 on iOS 10
 
 Upon launching the app and logging in, this is the screen you're greeted with.
 
-
+![](https://cdn.discordapp.com/attachments/232878436689903616/233320587802574850/IMG_0800.PNG)
 
 This is the **Friends** tab. From within this tab, there are five sections. 
 
@@ -26,22 +26,27 @@ This is the **Friends** tab. From within this tab, there are five sections.
 You should be welcomed by a very humble screen that looks like this. 
 
 Oh, and the pictures from here on out will be on my bot's old account.
-  https://cdn.discordapp.com/attachments/231387595429380097/232940111875145729/IMG_0802.PNG
+
+![](https://cdn.discordapp.com/attachments/231387595429380097/232940111875145729/IMG_0802.PNG)
 
 On top, you can find a conversation, or start one. Pretty self-explanatory there. 
 
 So, do you already have servers? If so, give them a click.
 It should look like this
-  https://cdn.discordapp.com/attachments/231387595429380097/232959307157733378/IMG_08281.PNG
+
+![](https://cdn.discordapp.com/attachments/231387595429380097/232959307157733378/IMG_08281.PNG)
 
 Now, you can slide up and down to navigate through the different text and voice channels. Text on top, voice on bottom.
 
-This is how the interface looks like when you're in a text chat  https://cdn.discordapp.com/attachments/231387595429380097/232962122852728833/IMG_08291.PNG
+This is how the interface looks like when you're in a text chat  
+
+![](https://cdn.discordapp.com/attachments/231387595429380097/232962122852728833/IMG_08291.PNG)
 
 Swipe from right to left, or click the little two people in the upper right corner, shall bring you...... THE MEMBER LIST! ONLINE AND OFFLINE!
 
 (**Warning:** offline will not be shown if server has 100 or more members)
-  https://cdn.discordapp.com/attachments/231387595429380097/232962669261488128/IMG_08301.PNG
+
+![](https://cdn.discordapp.com/attachments/231387595429380097/232962669261488128/IMG_08301.PNG)
 
 And, that's about it! Hop on to #mobile-settings to see how the user settings work! 
 
