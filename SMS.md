@@ -1,57 +1,96 @@
 Guide:
   ```
-Basic Server Information
+Moderate Server Information
 ```
-**Wait... Oh welcome back**
 
-Hey, welcome to basic server information!
+**Wow, hiya!** So this is where things grow a bit more difficult!
 
-Now that you have a setup server, and got your basic roles going lets look at some more setup you can do!
+You have a pretty good server going so far if you followed the steps up till now, some bots and some good basic roles. This is where those get applied more though.
 
-**Checking your Roles**
-**====================**
+Once you have the basics on a server you could just call it good, or you could put more time in it to make it look amazing and have well defined permissions and roles so everything runs smoothly. 
 
-So lets say you are making a server for a fandom, each different character you might like is a seperate role with that fandom characters' favorite color. How would you put all these together and keep a good role order?
+_`*`- My goal is always to make servers that could run if I disappeared, I always have a second in command and Moderators to run things if I, or the Admins, can't.
+_`*`_ Some people prefer to keep servers more directly under their control, can't always trust everyone, right?
+**Neither of these is the wrong or right approach, it all depends on you as a Server Owner.**
 
-Should your roles look like this?
-  https://cdn.discordapp.com/attachments/232878889897164810/232949085651468289/unorganized.png
-  **No!** That picture shows a messy role setup that would make a hierarchy impossible, to keep a server functioning well you need a nice order to be set up.
-If you are going for organization, that wouldn’t do well for you.
+You might be wondering now, "What's next...? I already set up the server didn't I?"
+Yes you did, but now we start making magic.
 
-A good way to do this is to put leadership roles on the top, and then you can organize the other by color, or even by alphabet. (OCD people... I feel your pain)
+***==============================***
+  **Welcome Messages**
 
-Once you've done this, it'll probably look like this.
-  https://cdn.discordapp.com/attachments/232878889897164810/232949298403213315/organized.png
-  It's important that roles like "Admin" "Mod" and other leadership roles are at/near the top, a Moderator with a role below everyone else wouldn't be able to do anything besides delete messages and mute people on Voice Chat. 
-The permissions system works in order, the higher the role, the higher the authority **NO MATTER WHAT PERMISSIONS ARE CLICKED**
+I will be jumping right into these, a Welcome Message and clearly defined rules make a good key to a functional server. Having these look nice, and be easily read is even better. If someone joins your server and see a nice set of rules and clean description of the server, most likely their opinion of your server is better than if it was unclear what they could or couldn't do.
 
-If Admin has "Administrator" clicked, and Mod has "Manage Roles" clicked, but Admin is below Mod, then Mod can just give themselves Admin and Admin can't do anything to stop them. The "Administrator" permission is like clicking all of them (so you don't need to click them all) but it doesn't allow people to skip the order of the roles.
-**====================**
+This is an example of a thrown together message
+  https://cdn.discordapp.com/attachments/232881360031842307/233592125701357569/unknown.png
+  This is an example of a cleanly made message
+  https://cdn.discordapp.com/attachments/232881360031842307/233592910795374592/unknown.png
+  There are millions of ways to making a Welcome Message, you could use message boxes and fancy script or you just indent and make it orderly. I prefer to use the first.
+(I will have how to do these in #d-tricks-of-the-trade )
 
-**Checking your Channels**
-**====================**
+Let’s go back to that fandom server, this is how I would do the intro
+  https://cdn.discordapp.com/attachments/232881360031842307/233593081180585984/unknown.png
+  It states the rules, and allows the user to get to know who you are, as the owner.
 
-Your channels permissions are also major as I said before, any role without "Administrator" permission clicked will have to follow any permissions set on every channel. You could make Mod have every permission except "Administrator" but if the channels block all of them then the Mod is useless on that channel.
-  https://cdn.discordapp.com/attachments/232878889897164810/232949513936044032/unknown.png
-  A good practice on channels is to not add every role specifically, just set the roles permissions and then on each channel just click view for everyone and leave the rest of them Blank, not an X or a Check. This means all the permissions will be set exactly how they are in the roles.
-  https://cdn.discordapp.com/attachments/232878889897164810/232949672212168704/unknown.png
-  The above is only a problem if you make a hidden channel, like a Moderators only channel. To do this simply unclick view for everyone and click view on Moderators/Admins. Making one of these channels is one of the exceptions to the "You shouldn't manually add each role." rule. Manually setting these is usually smarter, so mods can't delete other mods messages in this channel.
-  https://cdn.discordapp.com/attachments/232878889897164810/232949760724697089/unknown.png
-  **====================**
+***==============================***
+**Using Invites**
 
-**Checking your Voice Channels**
-**====================**
+This is a big thing, actually inviting people.
+I didn't include this under basic because server prep is more important at first than inviting people, it doesn't matter how many people you invite at first if the server doesn't have a good idea and setup. Most people now want to see a well made server, with a good staff team.
 
-Voice Channels can be a bit trickier than regular Channels, but the idea is pretty much the same. You shouldn't have to worry about any of the permissions as long as it isn't restricted to a role, if it is then you have to add all the roles that can access it. (Like a staff, or vip voice chat)
-**====================**
+Creating a server invite can be done via this button on every channel.
+  https://cdn.discordapp.com/attachments/232881360031842307/233593331622477824/unknown.png
+  I usually limit this to just my welcome message channel, that way people join and see my Intro to the server no matter what.
 
-**Rules and Welcome**
-**====================**
+When you create a server invite you have a few options on how to do this, you can set time amount and use amounts; when either of these is met, the link stops working.
+  https://cdn.discordapp.com/attachments/232881360031842307/233593545645228033/unknown.png
+  Just use the gear in the bottom right corner to see more options!
 
-This is a basic thing on a server, every server should have a Rules and Welcome unless the server is based around chaos, like a meme or shitpost server.
-The only reason I wouldn’t is if the rules are super obvious.
-  https://cdn.discordapp.com/attachments/232878889897164810/232949874818154496/unknown.png
-  I will post more examples in the Server Management guides but these channels should only allow Admins and you, the owner, to talk. This allows you to post rules everyone can see.
-  https://cdn.discordapp.com/attachments/232878889897164810/232950222278492162/unknown.png
-  If you have any questions so far, just ask in #support . If not head on down to the Server Management guides for more server advice, or the Bot guide for your Bot related information!
+I usually include a permanent invite link in my Welcome Message, this is a link with **No Limit** on time, or uses.
+  https://cdn.discordapp.com/attachments/232881360031842307/233593752168562688/unknown.png
+  Once you have an invite link you can do a few things with it:
+_`*`_ You can send the invite link, with a description to some friends who might wanna join.
+_`*`_ You can find places to advertise the link, **where you are allowed to**.
+_`*`_ You can visit a server list (The Portal, Server Central, Discord Server List) and post it there, following their rules. (check #discord-resources for links to these)
+and lastly
+_`*`_ You can put it on your "Now Playing" game slot so anyone reading your game will notice it and come check it out. (Not always recommended, but it works at times. You don't know who'll join if you are in any big servers though)
+
+How you use your invites, and making sure you explain it well and be polite to people is important in advertising your server at first, and becomes even more important as you grow.
+
+Here's an example
+  https://cdn.discordapp.com/attachments/232881360031842307/233593934893285377/unknown.png
+  ***==============================***
+**Special Perks**
+
+Here's something you can do as your server grows.
+
+You can set aside some higher roles, and channels for people who have been around a long time or are super active. 
+
+You do this by the same idea as staff rooms in the other server guides, you just make a channel only able to be seen by that role and there you go, a channel for them. 
+If you throw in some cool colors on those roles, and put some fun stuff in their channels (like another music channel with a different bot, or a different bot like a Shitposting bot) it'll help motivate people to be more active on your server.
+
+***==============================***
+  **Do's and Dont's**
+
+Here are some **BIG** dos and don'ts with your servers:
+
+_`*`_ **Don't** repeatedly ask people to join, post something once and move on. Mentioning it a few days later is okay, but not every few hours.
+
+_`*`_ **Don't** make everyone an admin unless the point of your server is to be a giant chaos zone.
+
+_`*`_ **Don't** make someone an admin or a mod **JUST** because they asked, figure out why they want it or make an application. Random Mods and Admins can ruin a server. 
+
+_`*`_ **Do** make a probation role, or restricted role for if your server gets too big and people start breaking rules. Before you kick or ban anyone, locking someone in a channel only staff and a role 'Restricted' can see allows you to punish the user without kicking them.
+
+_`*`_ **Do** listen to suggestions from your members, what they have to say can help improve and increase activity in a server. None of us notice everything we could do.
+
+_`*`_ **Do** disable Talk-To-Speech on all channels people might talk a lot in, this allows people to make a bot speak in your channels. It's a useful tool for big servers to make announcements but not a good thing for random users to be able to use.
+
+_`*`_ **DO** disable "Speak" on a Music Bots Voice channel for all but the bot, it's beyond annoying to hear people talking when you are listening to music (even if you can mute them).
+
+**Restricted channel example:**
+  https://cdn.discordapp.com/attachments/232881360031842307/233594487593631745/unknown.png
+  ***==============================***
+
+**For more stuff keep on down the server management guide list!**
 
