@@ -41,4 +41,4 @@ In here, you can change the way Discord looks.</p>
 
 <p>Oh you want to read something on desktop? Take a look at the desktop guides!</p>
 
-<p>If you need help or if you have feedback or ideas drop by the server.</p>
+<p>If you need help, drop by #support if you have feedback or ideas drop by the server.</p>
